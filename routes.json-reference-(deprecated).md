@@ -1,4 +1,3 @@
-# routes.json reference (deprecated)
 
 **Functionality defined in the _routes.json_ file is now deprecated and better implemented in the Azure Static Web Apps [configuration file](https://docs.microsoft.com/azure/static-web-apps/configuration#routes).**
 
