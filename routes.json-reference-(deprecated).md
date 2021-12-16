@@ -324,7 +324,7 @@ All responses include the `content-security-policy` headers with a value of `def
 
 ## Restrictions
 
-- The _routes.json_ file cannot be more than 100 KB
+- The _routes.json_ file cannot be more than 10 KB
 - The _routes.json_ file supports a maximum of 50 distinct roles
 
 See the Quotas article for general restrictions and limitations.
